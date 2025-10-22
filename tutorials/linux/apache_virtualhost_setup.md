@@ -1,4 +1,3 @@
-````markdown
 # 🐧 Apache VirtualHost Setup
 
 This guide explains:
@@ -219,5 +218,3 @@ Multiple local projects can coexist safely with proper VirtualHost configuration
 Created by **Muhammed Asaad** – Computer Engineer.
 
 🔗 **GitHub:** [https://github.com/ox0d](https://github.com/ox0d)
-
-```
